@@ -1,0 +1,2327 @@
+{
+  "customer_name": "林小美",
+  "order_date": "2025-03-29",
+  "items": [
+    {
+      "product_id": "R015200",
+      "matched_name": "無骨雞排",
+      "original_input": "無骨雞排",
+      "quantity": 18,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "R005041",
+      "matched_name": "上海雪菜",
+      "original_input": "上海雪菜",
+      "quantity": 4,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "G015050",
+      "matched_name": "中華雞蛋豆腐",
+      "original_input": "中華雞蛋豆腐",
+      "quantity": 6,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "H005102",
+      "matched_name": "蛤仔小/七分",
+      "original_input": "蛤仔小/七分",
+      "quantity": 20,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "G013070",
+      "matched_name": "板豆腐大漢-大",
+      "original_input": "板豆腐大漢-大",
+      "quantity": 8,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "E002109",
+      "matched_name": "櫻桃蘿蔔",
+      "original_input": "櫻桃蘿蔔",
+      "quantity": 16,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "Q041041",
+      "matched_name": "蛋餃桂冠",
+      "original_input": "蛋餃桂冠",
+      "quantity": 10,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "S015390",
+      "matched_name": "蕃茄醬",
+      "original_input": "蕃茄醬",
+      "quantity": 19,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "S007033",
+      "matched_name": "油麵(大維)",
+      "original_input": "油麵(大維)",
+      "quantity": 4,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "D011010",
+      "matched_name": "苦瓜",
+      "original_input": "苦瓜",
+      "quantity": 5,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "G005010",
+      "matched_name": "豆干",
+      "original_input": "豆干",
+      "quantity": 1,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "Q027071",
+      "matched_name": "大湯圓白",
+      "original_input": "大湯圓白",
+      "quantity": 18,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "S007461",
+      "matched_name": "河粉(台式)",
+      "original_input": "河粉(台式)",
+      "quantity": 11,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "D049013",
+      "matched_name": "熟凍栗子肉",
+      "original_input": "熟凍栗子肉",
+      "quantity": 10,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "N001020",
+      "matched_name": "光鴨",
+      "original_input": "光鴨",
+      "quantity": 11,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "C003092",
+      "matched_name": "真空綠竹筍去殼/沙拉筍",
+      "original_input": "真空綠竹筍去殼/沙拉筍",
+      "quantity": 9,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "F001081",
+      "matched_name": "杏鮑菇小/杏鮑菇C",
+      "original_input": "杏鮑菇小/杏鮑菇C",
+      "quantity": 17,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "E009030",
+      "matched_name": "蒜片",
+      "original_input": "蒜片",
+      "quantity": 11,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "R003020",
+      "matched_name": "酸菜絲/酸菜葉切絲",
+      "original_input": "酸菜絲/酸菜葉切絲",
+      "quantity": 4,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "M001090",
+      "matched_name": "羊小排",
+      "original_input": "羊小排",
+      "quantity": 8,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "B029022",
+      "matched_name": "紅鳳菜",
+      "original_input": "紅鳳菜",
+      "quantity": 18,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "Q009010",
+      "matched_name": "肉粽",
+      "original_input": "肉粽",
+      "quantity": 18,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "B067015",
+      "matched_name": "苜蓿芽",
+      "original_input": "苜蓿芽",
+      "quantity": 13,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "E009028",
+      "matched_name": "蒜仁大/去頭/去尾",
+      "original_input": "蒜仁大",
+      "quantity": 13,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "D027014",
+      "matched_name": "甜豆",
+      "original_input": "甜豆",
+      "quantity": 1,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "B027003",
+      "matched_name": "蘿蔓生菜(本地)",
+      "original_input": "蘿蔓生菜(本地)",
+      "quantity": 19,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "G015090",
+      "matched_name": "大漢嫩豆腐",
+      "original_input": "大漢嫩豆腐",
+      "quantity": 20,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "D013020",
+      "matched_name": "扁蒲",
+      "original_input": "扁蒲",
+      "quantity": 19,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "B007013",
+      "matched_name": "山東大白菜",
+      "original_input": "山東大白菜",
+      "quantity": 10,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "B067013",
+      "matched_name": "銀芽",
+      "original_input": "銀芽",
+      "quantity": 10,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "H007050",
+      "matched_name": "小卷",
+      "original_input": "小卷",
+      "quantity": 12,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "C005031",
+      "matched_name": "泰國蘆筍去皮",
+      "original_input": "泰國蘆筍去皮",
+      "quantity": 9,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "D045010",
+      "matched_name": "新鮮白果",
+      "original_input": "新鮮白果",
+      "quantity": 6,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "D017082",
+      "matched_name": "黑柿蕃茄",
+      "original_input": "黑柿蕃茄",
+      "quantity": 12,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "F009050",
+      "matched_name": "海帶根",
+      "original_input": "海帶根",
+      "quantity": 12,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "C037011",
+      "matched_name": "荸薺\\馬蹄肉\\馬薯\\地梨去皮",
+      "original_input": "薺\\馬蹄肉\\馬薯\\地梨去皮",
+      "quantity": 20,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "C027060",
+      "matched_name": "洋地瓜(刈薯)",
+      "original_input": "洋地瓜(刈薯)",
+      "quantity": 5,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "J009120",
+      "matched_name": "豬肝",
+      "original_input": "豬肝",
+      "quantity": 2,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "J011060",
+      "matched_name": "里肌肉條",
+      "original_input": "里肌肉條",
+      "quantity": 3,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "B001007",
+      "matched_name": "高麗菜絲",
+      "original_input": "高麗菜絲",
+      "quantity": 20,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "J009355",
+      "matched_name": "豬絞肉/粗",
+      "original_input": "豬絞肉/粗",
+      "quantity": 4,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "L001250",
+      "matched_name": "牛筋",
+      "original_input": "牛筋",
+      "quantity": 4,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "F001010",
+      "matched_name": "生香菇",
+      "original_input": "生香菇",
+      "quantity": 10,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "A057040",
+      "matched_name": "小西瓜/小玉",
+      "original_input": "小西瓜/小玉",
+      "quantity": 6,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "Q053110",
+      "matched_name": "古早味排骨/翡翠大排",
+      "original_input": "古早味排骨/翡翠大排",
+      "quantity": 3,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "C021012",
+      "matched_name": "洋芋\\馬鈴薯丁",
+      "original_input": "洋芋\\馬鈴薯丁",
+      "quantity": 2,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "Q043020",
+      "matched_name": "肉羹",
+      "original_input": "肉羹",
+      "quantity": 8,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "B023020",
+      "matched_name": "小芥菜",
+      "original_input": "小芥菜",
+      "quantity": 7,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "H001170",
+      "matched_name": "魚皮",
+      "original_input": "魚皮",
+      "quantity": 6,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "J009282",
+      "matched_name": "虎掌",
+      "original_input": "虎掌",
+      "quantity": 9,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "J009031",
+      "matched_name": "豬柳",
+      "original_input": "豬柳",
+      "quantity": 6,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "D025011",
+      "matched_name": "荷蘭豆去蒂",
+      "original_input": "荷蘭豆去蒂",
+      "quantity": 10,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "G005050",
+      "matched_name": "白干絲\\白豆干絲",
+      "original_input": "白干絲\\白豆干絲",
+      "quantity": 20,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "H001021",
+      "matched_name": "吳郭魚海",
+      "original_input": "吳郭魚海",
+      "quantity": 15,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "C035010",
+      "matched_name": "芋頭",
+      "original_input": "芋頭",
+      "quantity": 2,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "G013141",
+      "matched_name": "四角油豆腐丁",
+      "original_input": "四角油豆腐丁",
+      "quantity": 12,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "J009021",
+      "matched_name": "豬肉片(厚片)-炒用",
+      "original_input": "豬肉片(厚片)-炒用",
+      "quantity": 14,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "B025020",
+      "matched_name": "廣東芥蘭",
+      "original_input": "廣東芥蘭",
+      "quantity": 1,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "Q055191",
+      "matched_name": "油條",
+      "original_input": "油條",
+      "quantity": 12,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "K003040",
+      "matched_name": "三節雞翅",
+      "original_input": "三節雞翅",
+      "quantity": 17,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "E003018",
+      "matched_name": "青蔥絲",
+      "original_input": "青絲",
+      "quantity": 4,
+      "match_score": 0.79,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "C005033",
+      "matched_name": "泰國綠蘆筍(小)",
+      "original_input": "泰國綠蘆筍(小)",
+      "quantity": 19,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "J009020",
+      "matched_name": "豬肉片",
+      "original_input": "豬肉片",
+      "quantity": 4,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "Q043020",
+      "matched_name": "肉羹",
+      "original_input": "肉羹",
+      "quantity": 4,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "C009050",
+      "matched_name": "紅蘿蔔絲",
+      "original_input": "紅蘿蔔絲",
+      "quantity": 9,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "F001012",
+      "matched_name": "生香菇大",
+      "original_input": "生香菇大",
+      "quantity": 9,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "D051033",
+      "matched_name": "紫花椰菜",
+      "original_input": "紫花椰菜",
+      "quantity": 12,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "B005020",
+      "matched_name": "圓白菜/包心白菜/大白菜",
+      "original_input": "圓白菜/包心白菜/大白菜",
+      "quantity": 4,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "G005172",
+      "matched_name": "炸豆皮",
+      "original_input": "炸豆皮",
+      "quantity": 13,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "K005031",
+      "matched_name": "仿雞腿切塊",
+      "original_input": "仿雞腿切塊",
+      "quantity": 6,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "E009030",
+      "matched_name": "蒜片",
+      "original_input": "蒜片",
+      "quantity": 17,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "B031015",
+      "matched_name": "油菜",
+      "original_input": "油菜",
+      "quantity": 3,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "D037050",
+      "matched_name": "東昇南瓜\\日本南瓜",
+      "original_input": "東昇南瓜\\日本南瓜",
+      "quantity": 20,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "S023220",
+      "matched_name": "生花生\\花生仁",
+      "original_input": "生花生\\花生仁",
+      "quantity": 20,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "B003010",
+      "matched_name": "小白菜/土白菜",
+      "original_input": "小白菜/土白菜",
+      "quantity": 17,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "Q027031",
+      "matched_name": "花生湯圓桂冠",
+      "original_input": "花生湯圓桂冠",
+      "quantity": 16,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "H001120",
+      "matched_name": "鯖魚",
+      "original_input": "鯖魚",
+      "quantity": 16,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "G017020",
+      "matched_name": "甜不辣片",
+      "original_input": "甜不辣片",
+      "quantity": 1,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "E009021",
+      "matched_name": "蒜仁去頭",
+      "original_input": "蒜仁去頭",
+      "quantity": 19,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "J001010",
+      "matched_name": "五花肉\\中肉\\三層肉",
+      "original_input": "五花肉\\中肉\\三層肉",
+      "quantity": 9,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "K013070",
+      "matched_name": "清雞胸肉",
+      "original_input": "清雞胸肉",
+      "quantity": 2,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "S015571",
+      "matched_name": "沙拉\\美乃滋\\沙拉醬",
+      "original_input": "沙拉\\美乃滋\\沙拉醬",
+      "quantity": 3,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "E011030",
+      "matched_name": "薑絲/子薑絲",
+      "original_input": "薑絲/子薑絲",
+      "quantity": 19,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "Q053050",
+      "matched_name": "金華火腿",
+      "original_input": "金華火腿",
+      "quantity": 13,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "S015581",
+      "matched_name": "沙拉\\美乃滋桂冠",
+      "original_input": "沙拉\\美乃滋桂冠",
+      "quantity": 20,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "D049015",
+      "matched_name": "冷凍栗子",
+      "original_input": "冷凍栗子",
+      "quantity": 3,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "R005131",
+      "matched_name": "福菜",
+      "original_input": "福菜",
+      "quantity": 1,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "G023620",
+      "matched_name": "素蝦仁",
+      "original_input": "素蝦仁",
+      "quantity": 11,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "B013010",
+      "matched_name": "空心菜/蕹菜",
+      "original_input": "空心菜/菜",
+      "quantity": 7,
+      "match_score": 0.97,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "F001090",
+      "matched_name": "杏鮑菇頭",
+      "original_input": "杏鮑菇頭",
+      "quantity": 1,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "Q015210",
+      "matched_name": "燻雞",
+      "original_input": "燻雞",
+      "quantity": 9,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "C021010",
+      "matched_name": "洋芋\\馬鈴薯",
+      "original_input": "洋芋\\馬鈴薯",
+      "quantity": 4,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "B003030",
+      "matched_name": "蚵白菜/鵝白菜",
+      "original_input": "白菜/鵝白菜",
+      "quantity": 1,
+      "match_score": 0.97,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "D027015",
+      "matched_name": "甜豆(去絲)",
+      "original_input": "甜豆(去絲)",
+      "quantity": 19,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "Q023200",
+      "matched_name": "炸魚排(自助餐用)",
+      "original_input": "炸魚排(自助餐用)",
+      "quantity": 10,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "E002310",
+      "matched_name": "巴西里",
+      "original_input": "巴西里",
+      "quantity": 14,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "Q055191",
+      "matched_name": "油條",
+      "original_input": "油條",
+      "quantity": 15,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "B001070",
+      "matched_name": "紫高麗/紫高麗球",
+      "original_input": "紫高麗",
+      "quantity": 14,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "Q045120",
+      "matched_name": "新竹貢丸",
+      "original_input": "新竹貢丸",
+      "quantity": 7,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "C003010",
+      "matched_name": "綠竹筍",
+      "original_input": "綠竹筍",
+      "quantity": 18,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "B023010",
+      "matched_name": "芥菜",
+      "original_input": "芥菜",
+      "quantity": 12,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "B067010",
+      "matched_name": "豆芽菜",
+      "original_input": "豆芽菜",
+      "quantity": 5,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "J017020",
+      "matched_name": "大排片",
+      "original_input": "大排片",
+      "quantity": 12,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "R015110",
+      "matched_name": "冷凍玉米粒",
+      "original_input": "冷凍玉米粒",
+      "quantity": 6,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "E009060",
+      "matched_name": "蒜粗",
+      "original_input": "蒜粗",
+      "quantity": 6,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "H005103",
+      "matched_name": "蛤仔中",
+      "original_input": "蛤仔中",
+      "quantity": 17,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "S015581",
+      "matched_name": "沙拉\\美乃滋桂冠",
+      "original_input": "沙拉\\美乃滋桂冠",
+      "quantity": 17,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "C031020",
+      "matched_name": "日本山藥",
+      "original_input": "日本山藥",
+      "quantity": 9,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "E007041",
+      "matched_name": "朝天椒切好\\小辣椒",
+      "original_input": "朝天椒切好\\小辣椒",
+      "quantity": 10,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "A087010",
+      "matched_name": "聖女/金甘",
+      "original_input": "聖女",
+      "quantity": 17,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "B015011",
+      "matched_name": "菠菜高山",
+      "original_input": "菠菜高山",
+      "quantity": 10,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "Q047030",
+      "matched_name": "士林香腸",
+      "original_input": "士林香腸",
+      "quantity": 5,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "G013140",
+      "matched_name": "油豆腐四角",
+      "original_input": "油豆腐四角",
+      "quantity": 17,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "B071180",
+      "matched_name": "石斛蘭",
+      "original_input": "石斛蘭",
+      "quantity": 7,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "S007460",
+      "matched_name": "河粉",
+      "original_input": "河粉",
+      "quantity": 3,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "C007050",
+      "matched_name": "白蘿蔔進口",
+      "original_input": "白蘿蔔進口",
+      "quantity": 11,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "Q033130",
+      "matched_name": "蝦仁卷\\蝦卷",
+      "original_input": "蝦仁卷\\蝦卷",
+      "quantity": 17,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "C007030",
+      "matched_name": "白蘿蔔絲",
+      "original_input": "白蘿蔔絲",
+      "quantity": 2,
+      "match_score": 1.0,
+      "file_name": "documents/sap_order_chinese_4.pdf"
+    },
+    {
+      "product_id": "F001182",
+      "matched_name": "鴻禧菇(包)",
+      "original_input": "鴻禧菇",
+      "quantity": 18,
+      "match_score": 0.88,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "S009360",
+      "matched_name": "花生粉",
+      "original_input": "花生粉",
+      "quantity": 18,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "B041010",
+      "matched_name": "龍鬚菜",
+      "original_input": "龍鬚菜",
+      "quantity": 20,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "D019010",
+      "matched_name": "紅椒/甜紅椒/紅甜椒",
+      "original_input": "紅椒/甜紅椒/紅甜椒",
+      "quantity": 9,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "Q015120",
+      "matched_name": "茶鵝",
+      "original_input": "茶鵝",
+      "quantity": 12,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "C003100",
+      "matched_name": "甘蔗筍",
+      "original_input": "甘蔗筍",
+      "quantity": 19,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "Q045060",
+      "matched_name": "貢丸大",
+      "original_input": "貢丸大",
+      "quantity": 16,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "J001011",
+      "matched_name": "冷凍五花肉條",
+      "original_input": "冷凍五花肉條",
+      "quantity": 8,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "G013080",
+      "matched_name": "老豆腐",
+      "original_input": "老豆腐",
+      "quantity": 20,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "L001230",
+      "matched_name": "牛肚",
+      "original_input": "牛肚",
+      "quantity": 7,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "J009380",
+      "matched_name": "豬板油\\二層油",
+      "original_input": "豬板油\\二層油",
+      "quantity": 10,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "R007060",
+      "matched_name": "筍絲",
+      "original_input": "筍絲",
+      "quantity": 12,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "J001071",
+      "matched_name": "五花肉塊/控肉在薄一點",
+      "original_input": "五花肉塊",
+      "quantity": 4,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "Q001030",
+      "matched_name": "涼拌豆干絲",
+      "original_input": "涼拌豆干絲",
+      "quantity": 3,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "B015016",
+      "matched_name": "進口小菠菜",
+      "original_input": "進口小菠菜",
+      "quantity": 20,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "G017030",
+      "matched_name": "甜不辣條",
+      "original_input": "甜不辣條",
+      "quantity": 5,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "N001020",
+      "matched_name": "光鴨",
+      "original_input": "光鴨",
+      "quantity": 15,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "H001170",
+      "matched_name": "魚皮",
+      "original_input": "魚皮",
+      "quantity": 6,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "J009380",
+      "matched_name": "豬板油\\二層油",
+      "original_input": "豬板油\\二層油",
+      "quantity": 16,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "L001190",
+      "matched_name": "牛柳",
+      "original_input": "牛柳",
+      "quantity": 19,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "C021012",
+      "matched_name": "洋芋\\馬鈴薯丁",
+      "original_input": "洋芋\\馬鈴薯丁",
+      "quantity": 4,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "D015010",
+      "matched_name": "茄子/麻荸茄/長茄",
+      "original_input": "茄子/麻茄/長茄",
+      "quantity": 2,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "Q027021",
+      "matched_name": "芝麻湯圓桂冠",
+      "original_input": "芝麻湯圓桂冠",
+      "quantity": 7,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "E011020",
+      "matched_name": "薑片",
+      "original_input": "薑片",
+      "quantity": 10,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "R015230",
+      "matched_name": "冷凍馬鈴薯丁",
+      "original_input": "冷凍馬鈴薯丁",
+      "quantity": 11,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "J009354",
+      "matched_name": "豬絞肉/細",
+      "original_input": "豬絞肉",
+      "quantity": 4,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "J009031",
+      "matched_name": "豬柳",
+      "original_input": "豬柳",
+      "quantity": 7,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "B071250",
+      "matched_name": "竹葉",
+      "original_input": "竹葉",
+      "quantity": 6,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "Q001150",
+      "matched_name": "涼拌豬頭皮",
+      "original_input": "涼拌豬頭皮",
+      "quantity": 14,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "J045010",
+      "matched_name": "火鍋豬肉片",
+      "original_input": "火鍋豬肉片",
+      "quantity": 14,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "R007060",
+      "matched_name": "筍絲",
+      "original_input": "筍絲",
+      "quantity": 18,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "G013090",
+      "matched_name": "油豆腐",
+      "original_input": "油豆腐",
+      "quantity": 1,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "S023210",
+      "matched_name": "油花生",
+      "original_input": "油花生",
+      "quantity": 14,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "Q033130",
+      "matched_name": "蝦仁卷\\蝦卷",
+      "original_input": "蝦仁卷\\蝦卷",
+      "quantity": 1,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "Q045300",
+      "matched_name": "鴨肉丸",
+      "original_input": "鴨肉丸",
+      "quantity": 20,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "B013010",
+      "matched_name": "空心菜/蕹菜",
+      "original_input": "空心菜/菜",
+      "quantity": 2,
+      "match_score": 0.97,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "S035030",
+      "matched_name": "紫蘇葉",
+      "original_input": "紫蘇葉",
+      "quantity": 11,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "B031015",
+      "matched_name": "油菜",
+      "original_input": "油菜",
+      "quantity": 2,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "B027010",
+      "matched_name": "茼萵\\冬蚵菜",
+      "original_input": "萵\\冬菜",
+      "quantity": 8,
+      "match_score": 0.9,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "G023600",
+      "matched_name": "素明蝦",
+      "original_input": "素明蝦",
+      "quantity": 3,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "E005069",
+      "matched_name": "紅蔥頭去皮去頭尾",
+      "original_input": "紅頭去皮去頭尾",
+      "quantity": 15,
+      "match_score": 0.89,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "E001014",
+      "matched_name": "芹菜/中芹去葉",
+      "original_input": "芹菜/中芹去葉",
+      "quantity": 3,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "A023012",
+      "matched_name": "紐西蘭奇異果",
+      "original_input": "紐西蘭奇異果",
+      "quantity": 7,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "C009050",
+      "matched_name": "紅蘿蔔絲",
+      "original_input": "紅蘿蔔絲",
+      "quantity": 13,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "J009061",
+      "matched_name": "豬大腸頭",
+      "original_input": "豬大腸頭",
+      "quantity": 16,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "Q037150",
+      "matched_name": "刈包\\割包",
+      "original_input": "刈包\\割包",
+      "quantity": 15,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "S007033",
+      "matched_name": "油麵(大維)",
+      "original_input": "油麵(大維)",
+      "quantity": 4,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "B005020",
+      "matched_name": "圓白菜/包心白菜/大白菜",
+      "original_input": "白菜",
+      "quantity": 8,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "R015070",
+      "matched_name": "冷凍青豆仁",
+      "original_input": "冷凍青豆仁",
+      "quantity": 1,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "E011070",
+      "matched_name": "子薑/嫩薑/水薑",
+      "original_input": "嫩薑",
+      "quantity": 9,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "B065050",
+      "matched_name": "韭菜",
+      "original_input": "韭菜",
+      "quantity": 13,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "R003030",
+      "matched_name": "酸菜心",
+      "original_input": "酸菜心",
+      "quantity": 14,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "C003034",
+      "matched_name": "麻竹筍絲",
+      "original_input": "麻竹筍絲",
+      "quantity": 13,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "L001360",
+      "matched_name": "牛鞭",
+      "original_input": "牛鞭",
+      "quantity": 3,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "G023100",
+      "matched_name": "素獅子頭",
+      "original_input": "素獅子頭",
+      "quantity": 15,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "E002407",
+      "matched_name": "紅火焰生菜",
+      "original_input": "紅火焰生菜",
+      "quantity": 1,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "S031120",
+      "matched_name": "真空白果",
+      "original_input": "真空白果",
+      "quantity": 4,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "J009330",
+      "matched_name": "豬後腿肉\\豬後腳",
+      "original_input": "豬後腿肉\\豬後",
+      "quantity": 13,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "K013070",
+      "matched_name": "清雞胸肉",
+      "original_input": "清雞胸肉",
+      "quantity": 7,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "J009355",
+      "matched_name": "豬絞肉/粗",
+      "original_input": "豬絞肉/粗",
+      "quantity": 6,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "D027011",
+      "matched_name": "甜豆去蒂",
+      "original_input": "甜豆去蒂",
+      "quantity": 7,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "R007020",
+      "matched_name": "桶筍",
+      "original_input": "桶筍",
+      "quantity": 15,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "E009010",
+      "matched_name": "蒜頭/蒜瓣",
+      "original_input": "蒜頭/蒜瓣",
+      "quantity": 17,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "Q035010",
+      "matched_name": "吐司",
+      "original_input": "吐司",
+      "quantity": 9,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "F001030",
+      "matched_name": "洋菇\\蘑菇",
+      "original_input": "洋菇\\菇",
+      "quantity": 14,
+      "match_score": 0.99,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "J001071",
+      "matched_name": "五花肉塊/控肉在薄一點",
+      "original_input": "五花肉塊/控肉在薄一點",
+      "quantity": 17,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "L001021",
+      "matched_name": "和尚頭牛肉片",
+      "original_input": "和尚頭牛肉片",
+      "quantity": 17,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "J009050",
+      "matched_name": "豬腱肉",
+      "original_input": "豬腱肉",
+      "quantity": 20,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "B063010",
+      "matched_name": "高山娃娃菜",
+      "original_input": "高山娃娃菜",
+      "quantity": 13,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "H009060",
+      "matched_name": "蝦卵",
+      "original_input": "蝦卵",
+      "quantity": 17,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "J009282",
+      "matched_name": "虎掌",
+      "original_input": "虎掌",
+      "quantity": 3,
+      "match_score": 1.0,
+      "file_name": "documents/oracle_order_chinese_1.pdf"
+    },
+    {
+      "product_id": "C009050",
+      "matched_name": "紅蘿蔔絲",
+      "original_input": "紅工K絲",
+      "quantity": 5,
+      "match_score": 0.67,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "B009010",
+      "matched_name": "青江菜",
+      "original_input": "青江菜",
+      "quantity": 4,
+      "match_score": 1.0,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "E009071",
+      "matched_name": "蒜末/蒜細",
+      "original_input": "辣椒末",
+      "quantity": 3,
+      "match_score": 0.84,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "E011030",
+      "matched_name": "薑絲/子薑絲",
+      "original_input": "薑絲",
+      "quantity": 2,
+      "match_score": 1.0,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "E009080",
+      "matched_name": "蒜泥",
+      "original_input": "蒜泥",
+      "quantity": 5,
+      "match_score": 1.0,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "E009090",
+      "matched_name": "蒜苗",
+      "original_input": "蒜苗",
+      "quantity": 2,
+      "match_score": 1.0,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "B007013",
+      "matched_name": "山東大白菜",
+      "original_input": "山東大白菜",
+      "quantity": 60,
+      "match_score": 1.0,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "E003020",
+      "matched_name": "宜蘭蔥/日蔥",
+      "original_input": "生蔥",
+      "quantity": 2,
+      "match_score": 0.94,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "C035012",
+      "matched_name": "芋頭去皮",
+      "original_input": "去皮芋頭",
+      "quantity": 20,
+      "match_score": 1.0,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "Q027090",
+      "matched_name": "小湯圓/紅白",
+      "original_input": "紅K",
+      "quantity": 3,
+      "match_score": 0.73,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "S007230",
+      "matched_name": "粿仔條",
+      "original_input": "粿條",
+      "quantity": 6,
+      "match_score": 0.91,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "Q019060",
+      "matched_name": "粉肝(真空包)",
+      "original_input": "粉肝",
+      "quantity": 3,
+      "match_score": 0.74,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "C027010",
+      "matched_name": "地瓜",
+      "original_input": "洋地瓜",
+      "quantity": 3,
+      "match_score": 0.81,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "B065080",
+      "matched_name": "韭黃",
+      "original_input": "茨黃",
+      "quantity": 3,
+      "match_score": 0.61,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "B029010",
+      "matched_name": "杏菜/莧菜",
+      "original_input": "去葉莧菜",
+      "quantity": 1,
+      "match_score": 0.86,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "D019030",
+      "matched_name": "青椒/青甜椒",
+      "original_input": "青椒",
+      "quantity": 3,
+      "match_score": 1.0,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "B063011",
+      "matched_name": "娃娃菜",
+      "original_input": "娃娃菜",
+      "quantity": 30,
+      "match_score": 1.0,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "D019010",
+      "matched_name": "紅椒/甜紅椒/紅甜椒",
+      "original_input": "紅甜椒",
+      "quantity": 3,
+      "match_score": 1.0,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "D051036",
+      "matched_name": "青花菜\\青花椰菜\\進口",
+      "original_input": "青花菜",
+      "quantity": 5,
+      "match_score": 1.0,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "B067012",
+      "matched_name": "黃豆芽",
+      "original_input": "綠豆芽",
+      "quantity": 2,
+      "match_score": 0.93,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "R007030",
+      "matched_name": "筍干\\筍乾",
+      "original_input": "筍干",
+      "quantity": 10,
+      "match_score": 1.0,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "E009021",
+      "matched_name": "蒜仁去頭",
+      "original_input": "去頭蒜仁",
+      "quantity": 8,
+      "match_score": 1.0,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "E002405",
+      "matched_name": "紅捲",
+      "original_input": "紅K絲",
+      "quantity": 2,
+      "match_score": 0.62,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "C031031",
+      "matched_name": "紫山藥",
+      "original_input": "紫山藥",
+      "quantity": 1,
+      "match_score": 1.0,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "B001001",
+      "matched_name": "高麗菜",
+      "original_input": "高麗菜",
+      "quantity": 3,
+      "match_score": 1.0,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "Q055080",
+      "matched_name": "皮蛋",
+      "original_input": "皮蛋",
+      "quantity": 10,
+      "match_score": 1.0,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "G015010",
+      "matched_name": "中華豆腐",
+      "original_input": "豆腐",
+      "quantity": 1,
+      "match_score": 0.84,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "S015581",
+      "matched_name": "沙拉\\美乃滋桂冠",
+      "original_input": "沙拉",
+      "quantity": 5,
+      "match_score": 1.0,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "E001030",
+      "matched_name": "西芹",
+      "original_input": "西芹",
+      "quantity": 3,
+      "match_score": 1.0,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "D003010",
+      "matched_name": "小黃瓜/花胡瓜",
+      "original_input": "小黃瓜",
+      "quantity": 2,
+      "match_score": 1.0,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "E011030",
+      "matched_name": "薑絲/子薑絲",
+      "original_input": "薑線",
+      "quantity": 1,
+      "match_score": 0.94,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "Q055330",
+      "matched_name": "鴨血",
+      "original_input": "鴨血",
+      "quantity": 3,
+      "match_score": 1.0,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "C003071",
+      "matched_name": "去殼茭白筍\\水筍\\水菱白筍",
+      "original_input": "去莖茭白筍",
+      "quantity": 3,
+      "match_score": 1.0,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "C031020",
+      "matched_name": "日本山藥",
+      "original_input": "日本山藥",
+      "quantity": 5,
+      "match_score": 1.0,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "G005013",
+      "matched_name": "豆干切片",
+      "original_input": "豆干片",
+      "quantity": 2,
+      "match_score": 0.95,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "B027002",
+      "matched_name": "美生菜/結球萵苣",
+      "original_input": "美生菜",
+      "quantity": 10,
+      "match_score": 1.0,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "Q027031",
+      "matched_name": "花生湯圓桂冠",
+      "original_input": "芝麻花生湯圓",
+      "quantity": 10,
+      "match_score": 0.86,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "R011011",
+      "matched_name": "碎菜脯/蘿蔔乾",
+      "original_input": "菜脯碎",
+      "quantity": 2,
+      "match_score": 1.0,
+      "file_name": "documents/image1.png"
+    },
+    {
+      "product_id": "B037010",
+      "matched_name": "九層塔",
+      "original_input": "力層塔",
+      "quantity": 6,
+      "match_score": 0.72,
+      "file_name": "documents/image2.png"
+    },
+    {
+      "product_id": "S023200",
+      "matched_name": "熟花生",
+      "original_input": "熟花生",
+      "quantity": 3,
+      "match_score": 1.0,
+      "file_name": "documents/image2.png"
+    },
+    {
+      "product_id": "F009080",
+      "matched_name": "海帶絲",
+      "original_input": "海帶絲",
+      "quantity": 3,
+      "match_score": 1.0,
+      "file_name": "documents/image2.png"
+    },
+    {
+      "product_id": "F009082",
+      "matched_name": "海帶絲/切斷/7cm",
+      "original_input": "(切斷7公分)",
+      "quantity": 1,
+      "match_score": 0.81,
+      "file_name": "documents/image2.png"
+    },
+    {
+      "product_id": "F001182",
+      "matched_name": "鴻禧菇(包)",
+      "original_input": "鴻禧菇",
+      "quantity": 2,
+      "match_score": 0.88,
+      "file_name": "documents/image2.png"
+    },
+    {
+      "product_id": "B027002",
+      "matched_name": "美生菜/結球萵苣",
+      "original_input": "美生菜",
+      "quantity": 2,
+      "match_score": 1.0,
+      "file_name": "documents/image2.png"
+    },
+    {
+      "product_id": "E011030",
+      "matched_name": "薑絲/子薑絲",
+      "original_input": "薑絲",
+      "quantity": 1,
+      "match_score": 1.0,
+      "file_name": "documents/image2.png"
+    },
+    {
+      "product_id": "E011020",
+      "matched_name": "薑片",
+      "original_input": "姜片",
+      "quantity": 1,
+      "match_score": 0.94,
+      "file_name": "documents/image2.png"
+    },
+    {
+      "product_id": "C009011",
+      "matched_name": "紅蘿蔔/大",
+      "original_input": "紅蘿蔔",
+      "quantity": 3,
+      "match_score": 1.0,
+      "file_name": "documents/image2.png"
+    },
+    {
+      "product_id": "C007011",
+      "matched_name": "白蘿蔔",
+      "original_input": "白蘿蔔條",
+      "quantity": 3,
+      "match_score": 0.89,
+      "file_name": "documents/image2.png"
+    },
+    {
+      "product_id": "Q055080",
+      "matched_name": "皮蛋",
+      "original_input": "皮蛋",
+      "quantity": 20,
+      "match_score": 1.0,
+      "file_name": "documents/image2.png"
+    },
+    {
+      "product_id": "E009030",
+      "matched_name": "蒜片",
+      "original_input": "蒜片",
+      "quantity": 1,
+      "match_score": 1.0,
+      "file_name": "documents/image2.png"
+    },
+    {
+      "product_id": "E009010",
+      "matched_name": "蒜頭/蒜瓣",
+      "original_input": "蒜頭",
+      "quantity": 1,
+      "match_score": 1.0,
+      "file_name": "documents/image2.png"
+    },
+    {
+      "product_id": "E001014",
+      "matched_name": "芹菜/中芹去葉",
+      "original_input": "芹菜(去葉)",
+      "quantity": 3,
+      "match_score": 0.95,
+      "file_name": "documents/image2.png"
+    },
+    {
+      "product_id": "E009090",
+      "matched_name": "蒜苗",
+      "original_input": "香苗",
+      "quantity": 2,
+      "match_score": 0.76,
+      "file_name": "documents/image2.png"
+    },
+    {
+      "product_id": "C029020",
+      "matched_name": "洋蔥",
+      "original_input": "蔥",
+      "quantity": 1,
+      "match_score": 0.85,
+      "file_name": "documents/image2.png"
+    },
+    {
+      "product_id": "B067101",
+      "matched_name": "大豆苗",
+      "original_input": "大豆苗",
+      "quantity": 3,
+      "match_score": 1.0,
+      "file_name": "documents/image2.png"
+    },
+    {
+      "product_id": "Q055310",
+      "matched_name": "情人果",
+      "original_input": "腰果",
+      "quantity": 3,
+      "match_score": 0.68,
+      "file_name": "documents/image2.png"
+    },
+    {
+      "product_id": "S015571",
+      "matched_name": "沙拉\\美乃滋\\沙拉醬",
+      "original_input": "醋",
+      "quantity": 1,
+      "match_score": 0.61,
+      "file_name": "documents/image2.png"
+    },
+    {
+      "product_id": "B065080",
+      "matched_name": "韭黃",
+      "original_input": "韭黃",
+      "quantity": 2,
+      "match_score": 1.0,
+      "file_name": "documents/image2.png"
+    },
+    {
+      "product_id": "B001001",
+      "matched_name": "高麗菜",
+      "original_input": "高麗菜",
+      "quantity": 5,
+      "match_score": 1.0,
+      "file_name": "documents/image2.png"
+    },
+    {
+      "product_id": "D019010",
+      "matched_name": "紅椒/甜紅椒/紅甜椒",
+      "original_input": "紅菜椒各",
+      "quantity": 2,
+      "match_score": 0.88,
+      "file_name": "documents/image2.png"
+    },
+    {
+      "product_id": "D023010",
+      "matched_name": "四季豆/敏豆",
+      "original_input": "四季豆",
+      "quantity": 2,
+      "match_score": 1.0,
+      "file_name": "documents/image2.png"
+    },
+    {
+      "product_id": "E007010",
+      "matched_name": "紅辣椒/大辣椒",
+      "original_input": "紅蘋果",
+      "quantity": 5,
+      "match_score": 0.81,
+      "file_name": "documents/image2.png"
+    },
+    {
+      "product_id": "D017020",
+      "matched_name": "牛蕃茄/牛番茄",
+      "original_input": "牛番茄",
+      "quantity": 2,
+      "match_score": 1.0,
+      "file_name": "documents/image2.png"
+    },
+    {
+      "product_id": "C003093",
+      "matched_name": "真空包綠竹筍(熟)/沙拉筍",
+      "original_input": "沙拉筍",
+      "quantity": 10,
+      "match_score": 1.0,
+      "file_name": "documents/image2.png"
+    },
+    {
+      "product_id": "S015581",
+      "matched_name": "沙拉\\美乃滋桂冠",
+      "original_input": "沙拉",
+      "quantity": 2,
+      "match_score": 1.0,
+      "file_name": "documents/image2.png"
+    },
+    {
+      "product_id": "Q043020",
+      "matched_name": "肉羹",
+      "original_input": "東坡肉",
+      "quantity": 12,
+      "match_score": 0.68,
+      "file_name": "documents/image.png"
+    },
+    {
+      "product_id": "J021010",
+      "matched_name": "肉皮\\豬皮",
+      "original_input": "豬皮",
+      "quantity": 8,
+      "match_score": 1.0,
+      "file_name": "documents/image.png"
+    },
+    {
+      "product_id": "J009354",
+      "matched_name": "豬絞肉/細",
+      "original_input": "細肉絲",
+      "quantity": 5,
+      "match_score": 0.79,
+      "file_name": "documents/image.png"
+    },
+    {
+      "product_id": "J009182",
+      "matched_name": "腩排\\子排\\中排4.5*4.5",
+      "original_input": "腩排",
+      "quantity": 1,
+      "match_score": 1.0,
+      "file_name": "documents/image.png"
+    },
+    {
+      "product_id": "Q007042",
+      "matched_name": "肴豬腳",
+      "original_input": "肴豬腳",
+      "quantity": 10,
+      "match_score": 1.0,
+      "file_name": "documents/image.png"
+    },
+    {
+      "product_id": "E009080",
+      "matched_name": "蒜泥",
+      "original_input": "蒜泥白肉",
+      "quantity": 2,
+      "match_score": 0.74,
+      "file_name": "documents/image.png"
+    },
+    {
+      "product_id": "B059010",
+      "matched_name": "廣東A/生菜葉",
+      "original_input": "廣東A/生菜葉",
+      "quantity": 15,
+      "match_score": 1.0,
+      "file_name": "email_20250819銷售訂單"
+    },
+    {
+      "product_id": "J017111",
+      "matched_name": "京都排骨",
+      "original_input": "京都排骨",
+      "quantity": 6,
+      "match_score": 1.0,
+      "file_name": "email_20250819銷售訂單"
+    },
+    {
+      "product_id": "E002411",
+      "matched_name": "綠火焰生菜",
+      "original_input": "綠火焰生菜",
+      "quantity": 6,
+      "match_score": 1.0,
+      "file_name": "email_20250819銷售訂單"
+    },
+    {
+      "product_id": "E011050",
+      "matched_name": "薑泥",
+      "original_input": "薑泥",
+      "quantity": 5,
+      "match_score": 1.0,
+      "file_name": "email_20250819銷售訂單"
+    },
+    {
+      "product_id": "Q017120",
+      "matched_name": "鯊魚煙",
+      "original_input": "鯊魚煙",
+      "quantity": 18,
+      "match_score": 1.0,
+      "file_name": "email_20250819銷售訂單"
+    },
+    {
+      "product_id": "Q039010",
+      "matched_name": "餛飩\\雲吞",
+      "original_input": "飩\\雲",
+      "quantity": 6,
+      "match_score": 0.8,
+      "file_name": "email_20250819銷售訂單"
+    },
+    {
+      "product_id": "G013042",
+      "matched_name": "板豆腐-硬",
+      "original_input": "板豆腐-硬",
+      "quantity": 9,
+      "match_score": 1.0,
+      "file_name": "email_20250819銷售訂單"
+    },
+    {
+      "product_id": "G005140",
+      "matched_name": "生豆腸",
+      "original_input": "生豆腸",
+      "quantity": 14,
+      "match_score": 1.0,
+      "file_name": "email_20250819銷售訂單"
+    },
+    {
+      "product_id": "H007040",
+      "matched_name": "軟絲\\軟時",
+      "original_input": "軟絲\\軟時",
+      "quantity": 11,
+      "match_score": 1.0,
+      "file_name": "email_20250819銷售訂單"
+    },
+    {
+      "product_id": "R015200",
+      "matched_name": "無骨雞排",
+      "original_input": "無骨雞排",
+      "quantity": 18,
+      "match_score": 1.0,
+      "file_name": "email_20250819銷售訂單"
+    },
+    {
+      "product_id": "R005041",
+      "matched_name": "上海雪菜",
+      "original_input": "上海雪菜",
+      "quantity": 4,
+      "match_score": 1.0,
+      "file_name": "email_20250819銷售訂單"
+    },
+    {
+      "product_id": "G015050",
+      "matched_name": "中華雞蛋豆腐",
+      "original_input": "中華雞蛋豆腐",
+      "quantity": 6,
+      "match_score": 1.0,
+      "file_name": "email_20250819銷售訂單"
+    },
+    {
+      "product_id": "H005102",
+      "matched_name": "蛤仔小/七分",
+      "original_input": "蛤仔小/七分",
+      "quantity": 20,
+      "match_score": 1.0,
+      "file_name": "email_20250819銷售訂單"
+    },
+    {
+      "product_id": "G013070",
+      "matched_name": "板豆腐大漢-大",
+      "original_input": "板豆腐大漢-大",
+      "quantity": 8,
+      "match_score": 1.0,
+      "file_name": "email_20250819銷售訂單"
+    },
+    {
+      "product_id": "E002109",
+      "matched_name": "櫻桃蘿蔔",
+      "original_input": "櫻桃蘿蔔",
+      "quantity": 16,
+      "match_score": 1.0,
+      "file_name": "email_20250819銷售訂單"
+    },
+    {
+      "product_id": "Q041041",
+      "matched_name": "蛋餃桂冠",
+      "original_input": "蛋餃桂冠",
+      "quantity": 10,
+      "match_score": 1.0,
+      "file_name": "email_20250819銷售訂單"
+    },
+    {
+      "product_id": "S015390",
+      "matched_name": "蕃茄醬",
+      "original_input": "蕃茄醬",
+      "quantity": 19,
+      "match_score": 1.0,
+      "file_name": "email_20250819銷售訂單"
+    },
+    {
+      "product_id": "S007033",
+      "matched_name": "油麵(大維)",
+      "original_input": "油麵(大維)",
+      "quantity": 4,
+      "match_score": 1.0,
+      "file_name": "email_20250819銷售訂單"
+    },
+    {
+      "product_id": "D011010",
+      "matched_name": "苦瓜",
+      "original_input": "苦瓜",
+      "quantity": 5,
+      "match_score": 1.0,
+      "file_name": "email_20250819銷售訂單"
+    },
+    {
+      "product_id": "G005010",
+      "matched_name": "豆干",
+      "original_input": "豆干",
+      "quantity": 1,
+      "match_score": 1.0,
+      "file_name": "email_20250819銷售訂單"
+    },
+    {
+      "product_id": "Q027071",
+      "matched_name": "大湯圓白",
+      "original_input": "大湯圓白",
+      "quantity": 18,
+      "match_score": 1.0,
+      "file_name": "email_20250819銷售訂單"
+    },
+    {
+      "product_id": "S007461",
+      "matched_name": "河粉(台式)",
+      "original_input": "河粉(台式)",
+      "quantity": 11,
+      "match_score": 1.0,
+      "file_name": "email_20250819銷售訂單"
+    },
+    {
+      "product_id": "D049013",
+      "matched_name": "熟凍栗子肉",
+      "original_input": "熟凍栗子肉",
+      "quantity": 10,
+      "match_score": 1.0,
+      "file_name": "email_20250819銷售訂單"
+    },
+    {
+      "product_id": "N001020",
+      "matched_name": "光鴨",
+      "original_input": "光鴨",
+      "quantity": 11,
+      "match_score": 1.0,
+      "file_name": "email_20250819銷售訂單"
+    },
+    {
+      "product_id": "C003092",
+      "matched_name": "真空綠竹筍去殼/沙拉筍",
+      "original_input": "真空綠竹筍去殼/沙拉筍",
+      "quantity": 9,
+      "match_score": 1.0,
+      "file_name": "email_20250819銷售訂單"
+    },
+    {
+      "product_id": "F001081",
+      "matched_name": "杏鮑菇小/杏鮑菇C",
+      "original_input": "杏鮑菇小/杏鮑菇C",
+      "quantity": 17,
+      "match_score": 1.0,
+      "file_name": "email_20250819銷售訂單"
+    },
+    {
+      "product_id": "E009030",
+      "matched_name": "蒜片",
+      "original_input": "蒜片",
+      "quantity": 11,
+      "match_score": 1.0,
+      "file_name": "email_20250819銷售訂單"
+    },
+    {
+      "product_id": "R003020",
+      "matched_name": "酸菜絲/酸菜葉切絲",
+      "original_input": "酸菜絲/酸菜葉切絲",
+      "quantity": 4,
+      "match_score": 1.0,
+      "file_name": "email_20250819銷售訂單"
+    },
+    {
+      "product_id": "M001090",
+      "matched_name": "羊小排",
+      "original_input": "羊小排",
+      "quantity": 8,
+      "match_score": 1.0,
+      "file_name": "email_20250819銷售訂單"
+    },
+    {
+      "product_id": "B029022",
+      "matched_name": "紅鳳菜",
+      "original_input": "紅鳳菜",
+      "quantity": 18,
+      "match_score": 1.0,
+      "file_name": "email_20250819銷售訂單"
+    }
+  ],
+  "status": "completed"
+}
