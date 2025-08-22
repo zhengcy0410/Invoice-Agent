@@ -49,7 +49,7 @@ class DatabaseConfig:
         self.mysql_config = {
             'host': 'localhost',
             'user': 'root',
-            'password': '19900410',
+            'password': '',
             'database': 'invoice_agent',
             'charset': 'utf8mb4',
             'collation': 'utf8mb4_unicode_ci'
@@ -67,7 +67,7 @@ class EmailConfig:
         self.email_configs = [
             {
                 "email": "389678070@qq.com",  # QQ邮箱
-                "password": "gkhjmjxglyjkbjaa",  # QQ邮箱授权码
+                "password": "",  # QQ邮箱授权码
                 "type": "QQ邮箱",
                 "imap_server": "imap.qq.com",
                 "imap_port": 993,
@@ -76,7 +76,7 @@ class EmailConfig:
             },
             {
                 "email": "zhengcy0410@gmail.com",  # Gmail备用
-                "password": "aA.6354030009",  # Gmail应用密码
+                "password": "",  # Gmail应用密码
                 "type": "Gmail",
                 "imap_server": "imap.gmail.com",
                 "imap_port": 993,
